@@ -1,78 +1,64 @@
 # Jawad Zeineddine
-### AI-Native Software Engineer · Full-Stack / SaaS / AI Systems / Automation / Production
 
-I build, integrate, and strengthen digital products — from full-stack SaaS platforms and business-critical applications to AI integrations, data pipelines, browser automation, and the infrastructure required to run them reliably.
+**CTO (2023–2026) · Senior Software Engineer · AI Automation & Technical Delivery**
 
-I work across product design constraints, frontend and backend engineering, databases, APIs, testing, deployment, and operational recovery. I can own a defined engineering milestone end to end or work as a white-label delivery partner for an existing team.
+**I build the software behind business operations — and I own the engineering work from requirements to reliable handoff.**
 
-**[Portfolio & case studies](https://mjszeineddine.github.io/)** · **[Project inquiry form](https://docs.google.com/forms/d/e/1FAIpQLSeTtJoymcR3Zr4JdVvCq8lY1yuiyp6w_FI_hqiLG6IvEJgqDg/viewform)** · **[LinkedIn Services](https://www.linkedin.com/services/page/a80620347a04800082/)** · **[Upwork](https://www.upwork.com/freelancers/~0108bf9dfc98b94e9a)** · **[Contra](https://contra.com/m_jawad_zeineddine_cn2cxwb3/work)**
+Lebanon (UTC+3) · Arabic / English · Open to remote **AI & Automation Operations Lead**, **Technical Delivery Lead**, **Senior Software Engineer**, **Backend / Integration Engineer**, and agency delivery partnerships.
 
-**Fix a broken Python or Playwright scraper — $179 fixed price:** [Order the scoped repair on Freelancer](https://www.freelancer.com/service/python/fix-a-broken-python-or-playwright-scraper). One existing extraction workflow, one source, targeted defect repair with a reproducible check and source-code handoff; permitted access only.
+[**Engineering portfolio**](https://mjszeineddine.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/jawad-zeineddine-2279b613a/) · [**Project inquiry**](https://docs.google.com/forms/d/e/1FAIpQLSeTtJoymcR3Zr4JdVvCq8lY1yuiyp6w_FI_hqiLG6IvEJgqDg/viewform) · [**Email**](mailto:mjawadzeineddine@gmail.com)
 
-**Fixed-scope AI integration — $2,000 starting price:** [Order on Upwork](https://www.upwork.com/services/product/development-it-a-working-ai-workflow-integrated-into-your-existing-software-2110380951451757907?ref=project_share) or [inquire on Contra](https://contra.com/s/RoWZRr3c-integrate-an-ai-workflow-into-your-existing-software). Both describe one scoped AI workflow integrated into an existing product, with testing and handoff; final acceptance criteria depend on the client's existing system.
+---
 
-## Engineering disciplines
+## Where I contribute
 
-| Capability | Where I contribute |
+| Business need | Engineering ownership |
 | --- | --- |
-| **Full-stack products & SaaS** | React/TypeScript interfaces, Node.js/FastAPI APIs, authentication, admin panels, PostgreSQL, operational dashboards |
-| **AI systems & integration** | Connect LLM capabilities with existing software, external services and application workflows; scope safe, testable integrations |
-| **Business automation & data** | Python, Playwright/Scrapy/Selenium, ETL, APIs, webhooks, structured outputs, validation and deduplication |
-| **Production engineering** | Docker, CI/CD, release readiness, debugging, reliability tests, recovery and handover |
+| **AI & automation delivery** | Integrate AI-enabled workflows into real applications; APIs, webhooks, data validation, background jobs, observability and failure handling. |
+| **Technical leadership** | Turn commercial requirements into milestones, architecture, release criteria, priorities, and accountable technical handoffs. |
+| **Backend / platform reliability** | Python/FastAPI, TypeScript/Node.js, PostgreSQL, queues, authentication, deployment, tests and recovery. |
+| **Full-stack product delivery** | React/Next.js applications, admin/operations software, merchant and courier workflows, ecommerce, responsive and Arabic/RTL UX. |
+| **Web data / browser automation** | Python, Playwright, Scrapy, Selenium, source-aware collection, normalization, deduplication and structured pipelines. |
 
-## Professional record (2023–2026)
+**Professional background:** CTO / Senior Software Engineer at **ShiftWaveX (2023–2026)**, with responsibility spanning requirements, development, integration, deployment, and production support. Previous project records cover **20+ websites and 3 mobile projects**. Web-scraping/browser-automation work has covered **100+ websites since 2020**. These are experience figures, **not** invented marketplace sales, customer-count claims or public code counts.
 
-**ShiftWaveX · CTO / Senior Software Engineer · 2023–2026.** Full-stack applications, SaaS architecture, browser automation, API integrations, release controls, and production troubleshooting. The experience summarized here spans multiple years, even where the public proof was documented more recently. Profile records describe **20+ websites and 3 mobile projects**; these are historical experience figures, not verified marketplace sales.
+## Inspectable engineering evidence
 
-**Web-data engineering · since 2020.** Hands-on extraction and browser automation on **100+ sites** across JavaScript-rendered pages, APIs, pagination and structured normalization. This is professional experience, **not** a claim of 100 public repositories or 100 paying clients.
+| Evidence | Technical scope | What it proves — and what it doesn't |
+| --- | --- | --- |
+| [**Reliable Webhook Worker**](https://github.com/MJszeineddine/reliable-webhook-worker) | Fastify/TypeScript, HMAC, Zod, Redis, BullMQ, idempotency, retries, Vitest, Docker | Public runnable **synthetic engineering sample**. Unit tests (6/6) and typecheck were verified locally on **21 Oct 2026**; not a claim of production client deployment. |
+| [**GoPilot Express**](https://github.com/MJszeineddine/gopilot-express-case-study) | Multi-role merchant/dispatcher/courier/owner logistics system; React/TypeScript + FastAPI, COD, Arabic/RTL | Architecture case study of private work. Local UAT evidence on 21 Oct 2026 recorded **88/88 browser tests** and **64/64 targeted security/finance checks**. These are testing outcomes, **not** independent production certification. |
+| [**LOOSH commerce**](https://github.com/MJszeineddine/loosh-ecommerce-case-study) | Ecommerce storefront/admin, inventory state, COD order lifecycle, PostgreSQL, deployment checks | Public design/architecture case study; source and customer information stay private. |
+| [**Web scraping lab**](https://github.com/MJszeineddine/MJszeineddine/tree/main/scraping-lab) | Python HTTP extraction, Playwright/Scrapy, validation, FastAPI, deduplication | Representative examples using permitted demo sources, separate from past client engagements. |
+| [**Telegram Client Operations Engine**](https://github.com/MJszeineddine/jawad-telegram-client-engine) | Technical intake, attribution, idempotent transaction-state checks, validation, threat model | Public local demo with synthetic data; **not** proof of paid subscribers, on-chain receipts or customer acquisition. |
 
-**What can be inspected publicly today:** the linked case studies and synthetic engineering samples below. Proprietary code, private user data, fake reviews and invented client results are excluded.
+### How I approach production problems
 
-### Evidence trail by engineering discipline
+`Business requirement → System boundaries → Implementation → Failure cases → Repeatable tests → Observability / recovery → Handoff`
 
-- **Operations & logistics:** [GoPilot Express case study](https://github.com/MJszeineddine/gopilot-express-case-study) — merchant/dispatcher/courier/owner workflow architecture, API boundaries, COD, bilingual UX, release requirements.
-- **Commerce & administration:** [LOOSH case study](https://github.com/MJszeineddine/loosh-ecommerce-case-study) — catalog and variants, inventory state transitions, COD checkout, PostgreSQL, admin tooling.
-- **Reliable integrations:** [Webhook Worker](https://github.com/MJszeineddine/reliable-webhook-worker) — TypeScript, signed intake, deduplication, Redis/BullMQ retry rules, tests and CI. *Open demonstration, not a client engagement.*
-- **Browser automation:** [Scraping Lab](https://github.com/MJszeineddine/MJszeineddine/tree/main/scraping-lab) — Playwright/Scrapy/HTTP extraction, FastAPI, validation and deterministic examples. *Public demo sources only.*
+- Prioritize the business-critical path rather than producing unvalidated features.
+- Design for duplicate events, transient provider failures, incorrect input, bad permissions and partial failure.
+- Make release decisions from reproducible evidence, with a clear distinction between **local/UAT success** and **production acceptance**.
+- Translate technical constraints into decisions nontechnical stakeholders and agency partners can act on.
 
-**Small fixed-scope entry point:** [Fix a broken Python or Playwright scraper — $179](https://www.freelancer.com/service/python/fix-a-broken-python-or-playwright-scraper). Define one defect, one source, input/output acceptance tests and handoff before work begins.
+## Technology
 
-## Selected engineering work
+**Core engineering:** Python, FastAPI, TypeScript, Node.js, React, Next.js, SQL/PostgreSQL, SQLite, Redis, REST APIs, webhooks, Docker, GitHub Actions, CI/CD.
 
-### [GoPilot Express — logistics operations platform](https://github.com/MJszeineddine/gopilot-express-case-study)
-Multi-role delivery workflows for merchants, dispatchers, couriers and owners, with operational data, COD considerations, role-aware interfaces, bilingual UX, APIs and release controls. Public material is an architecture case study, not proprietary source.
+**Automation and integration:** Playwright, Scrapy, Selenium, browser workflows, event pipelines, queues, workflow orchestration, AI/LLM integrations, data transformation, monitoring.
 
-### [LOOSH — e-commerce and back-office platform](https://github.com/MJszeineddine/loosh-ecommerce-case-study)
-Storefront, inventory, order lifecycle, COD operations, bilingual interfaces, backend/data architecture and deployment/release verification. Public documentation excludes confidential business data.
+**Delivery and quality:** testing with Vitest and Playwright, API/integration/E2E validation, release gates, RBAC/security checks, rollback/restore planning, bilingual/RTL product UX.
 
-### [Reliable Webhook Worker — production-style TypeScript sample](https://github.com/MJszeineddine/reliable-webhook-worker)
-Synthetic CRM webhook demonstration covering signed intake, strict validation, Redis-backed idempotency, BullMQ retry patterns, worker processes and automated checks. This is engineering proof, not a claim of client results.
+**Platform accuracy:** My strongest publicly inspectable automation evidence is **code-first integration and browser/data engineering**. I do not present my Make/n8n account experiments as proof of extensive paid client deployments on those platforms.
 
-### [Web Scraping & Browser Automation Lab](./scraping-lab)
-Public sample with HTTP-first extraction, Playwright rendering, Scrapy pagination, FastAPI delivery, Pydantic validation, retry handling, normalization and deterministic deduplication. Uses permitted demo sources only.
+## Relevant roles & collaborations
 
-## Background
+I am a good fit for engineering teams and agencies that need a **hands-on technical lead** who can independently scope, implement, test and rescue complex workflows — rather than only configure tools or hand off diagrams.
 
-- **ShiftWaveX (2023–2026)** — CTO / Senior Software Engineer, working across web/mobile projects, backend systems, API integrations, automation, release reliability and technical delivery. Earlier profile records reference **20+ websites and 3 mobile projects**.
-- **Web-data engineering since 2020** — hands-on scraping/browser automation across **100+ websites**, including JavaScript-rendered pages, APIs, pagination and structured collection.
+- **AI & Automation Operations / Technical Delivery Lead** — technical ownership of execution and production readiness.
+- **Senior Backend / Full-Stack Engineer** — APIs, data, integrated operational software, reliability.
+- **White-label technical delivery** — integrations, automation repairs and narrowly defined milestones for agencies with paying end clients.
 
-These figures describe previous experience; public demos and architecture studies are not presented as customer performance metrics.
+**Discuss a role or scope:** [Email](mailto:mjawadzeineddine@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jawad-zeineddine-2279b613a/) · [Portfolio](https://mjszeineddine.github.io/).
 
-## How I work
-
-1. Define the product outcome and explicit technical acceptance criteria.
-2. Design the smallest reliable approach that meets the real requirements.
-3. Implement and test across boundaries — frontend, backend, data, external systems and failure paths.
-4. Document deployment, observability, recovery and ownership so delivery survives handoff.
-
-## Contact & collaboration
-
-For a scoped SaaS build, AI integration, full-stack milestone, production stabilization project or agency subcontract:
-
-- **Portfolio:** https://mjszeineddine.github.io/
-- **LinkedIn Services — request a project:** https://www.linkedin.com/services/page/a80620347a04800082/
-- **LinkedIn profile:** https://www.linkedin.com/in/jawad-zeineddine-2279b613a/
-- **Upwork:** https://www.upwork.com/freelancers/~0108bf9dfc98b94e9a
-- **Email:** mjawadzeineddine@gmail.com
-
-**Confidentiality:** public examples contain synthetic data, approved architectural descriptions and non-client-specific code. No credentials, private customer data or proprietary client source are published.
+**Confidentiality & evidence policy:** Public examples contain synthetic data, safe architecture notes, or code approved for publication. Client source, production credentials and customer records remain private. Demo results are not represented as real customer revenue.
