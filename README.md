@@ -6,7 +6,7 @@
 
 Lebanon (UTC+3) · Arabic / English · Open to remote **AI & Automation Operations Lead**, **Technical Delivery Lead**, **Senior Software Engineer**, **Backend / Integration Engineer**, and agency delivery partnerships.
 
-[**Engineering portfolio**](https://mjszeineddine.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/jawad-zeineddine-2279b613a/) · [**Project inquiry**](https://docs.google.com/forms/d/e/1FAIpQLSeTtJoymcR3Zr4JdVvCq8lY1yuiyp6w_FI_hqiLG6IvEJgqDg/viewform) · [**Email**](mailto:mjawadzeineddine@gmail.com)
+[**Recruiter / hiring profile**](https://mjszeineddine.github.io/hire.html) · [**Engineering portfolio**](https://mjszeineddine.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/jawad-zeineddine-2279b613a/) · [**Project inquiry**](https://docs.google.com/forms/d/e/1FAIpQLSeTtJoymcR3Zr4JdVvCq8lY1yuiyp6w_FI_hqiLG6IvEJgqDg/viewform) · [**Email**](mailto:mjawadzeineddine@gmail.com)
 
 ---
 
