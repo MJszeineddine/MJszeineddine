@@ -1,10 +1,10 @@
 # Jawad Zeineddine
 
-**CTO (2023–2026) · Senior Software Engineer · AI Automation & Technical Delivery**
+**Python & Playwright Automation Engineer | Backend, APIs & Webhook Reliability**
 
-**I build the software behind business operations — and I own the engineering work from requirements to reliable handoff.**
+**I build and repair permitted browser automation, structured data pipelines, API integrations and reliable webhook workers. Start with a scoped paid milestone, reproducible tests and a documented handoff.**
 
-Lebanon (UTC+3) · Arabic / English · Open to remote **AI & Automation Operations Lead**, **Technical Delivery Lead**, **Senior Software Engineer**, **Backend / Integration Engineer**, and agency delivery partnerships.
+Lebanon (Asia/Beirut) · Arabic / English · Remote contracts for Python/Playwright automation, data extraction, API integrations and backend reliability.
 
 [**Recruiter / hiring profile**](https://mjszeineddine.github.io/hire.html) · [**Engineering portfolio**](https://mjszeineddine.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/jawad-zeineddine-2279b613a/) · [**Project inquiry**](https://docs.google.com/forms/d/e/1FAIpQLSeTtJoymcR3Zr4JdVvCq8lY1yuiyp6w_FI_hqiLG6IvEJgqDg/viewform) · [**Email**](mailto:mjawadzeineddine@gmail.com)
 
@@ -53,10 +53,10 @@ Lebanon (UTC+3) · Arabic / English · Open to remote **AI & Automation Operatio
 
 ## Relevant roles & collaborations
 
-I am a good fit for engineering teams and agencies that need a **hands-on technical lead** who can independently scope, implement, test and rescue complex workflows — rather than only configure tools or hand off diagrams.
+I work with engineering teams and agencies that need a hands-on engineer to scope, implement, test and repair a specific automation or integration workflow.
 
-- **AI & Automation Operations / Technical Delivery Lead** — technical ownership of execution and production readiness.
-- **Senior Backend / Full-Stack Engineer** — APIs, data, integrated operational software, reliability.
+- **Browser automation / data engineering** — permitted extraction, configurable workflows, structured exports and recovery.
+- **Backend / API integration engineer** — signed webhooks, queues, validation, retries and reliability.
 - **White-label technical delivery** — integrations, automation repairs and narrowly defined milestones for agencies with paying end clients.
 
 **Discuss a role or scope:** [Email](mailto:mjawadzeineddine@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jawad-zeineddine-2279b613a/) · [Portfolio](https://mjszeineddine.github.io/).
